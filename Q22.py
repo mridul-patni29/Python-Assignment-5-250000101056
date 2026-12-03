@@ -1,0 +1,5 @@
+f = open("write_demo.txt", "w")
+f.write("Hello, this is write mode.\n")
+f.close()
+print("Mode 'w' creates the file / erases old content.")
+print(open("write_demo.txt").read())

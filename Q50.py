@@ -1,0 +1,13 @@
+import os
+f = open("lifecycle.txt", "w")
+f.write("Python file handling lifecycle demo.\n")
+f.write("Create, write, read, close, delete.\n")
+f.close()
+print("File created and written.")
+f = open("lifecycle.txt", "r")
+print("Contents:")
+print(f.read())
+f.close()
+print("File closed:", f.closed)
+os.remove("lifecycle.txt")
+print("File deleted. Exists?", os.path.exists("lifecycle.txt"))

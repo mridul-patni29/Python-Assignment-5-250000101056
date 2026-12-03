@@ -1,0 +1,7 @@
+f = open("append_demo.txt", "a")
+f.write("Text added in append mode.\n")
+f.close()
+f = open("append_demo.txt", "a")
+f.write("Another line appended.\n")
+f.close()
+print(open("append_demo.txt").read())
